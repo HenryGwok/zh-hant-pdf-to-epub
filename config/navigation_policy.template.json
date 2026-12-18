@@ -1,0 +1,15 @@
+{
+  "schema_version": "1",
+  "review_status": "pending",
+  "reviewer": null,
+  "reviewed_at": null,
+  "source_sha256": null,
+  "active_spec_sha256": null,
+  "user_instruction": null,
+  "max_depth": 3,
+  "excluded_frontmatter_ids": [],
+  "source_hierarchy": null,
+  "source_hierarchy_sha256": null,
+  "note_parent_ids": {},
+  "notes_heading": "本章註釋"
+}

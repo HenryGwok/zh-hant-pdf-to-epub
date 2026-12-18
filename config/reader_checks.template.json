@@ -1,0 +1,15 @@
+{
+  "source_sha256": null,
+  "checks": {
+    "import_and_cover": {"applicable": null},
+    "scope_boundaries_and_chapter_starts": {"applicable": null},
+    "ordinary_body_and_selection_search": {"applicable": null},
+    "quote_prototypes_and_negative_cases": {"applicable": null},
+    "images_tables_captions": {"applicable": null},
+    "note_forward_and_precise_return_per_type": {"applicable": null},
+    "native_navigation_hierarchy_and_targets": {"applicable": null},
+    "printed_contents_and_entry_reachability": {"applicable": null},
+    "font_reflow_light_dark": {"applicable": null},
+    "last_content_and_last_page": {"applicable": null}
+  }
+}

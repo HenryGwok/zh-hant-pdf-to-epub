@@ -1,0 +1,9 @@
+{
+  "schema_version": "3.0",
+  "source_sha256": null,
+  "notes_heading": "本章註釋",
+  "toc_page_suffixes": {},
+  "toc_links": {},
+  "numeric_note_label_template": "[{n}]",
+  "part_title_layouts": {}
+}

@@ -1,0 +1,4 @@
+{
+  "java": "work/tools/java/bin/java",
+  "epubcheck_jar": "work/tools/epubcheck/epubcheck.jar"
+}

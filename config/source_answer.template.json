@@ -1,0 +1,18 @@
+{
+  "pass": null,
+  "pdf_page": null,
+  "source_sha256": null,
+  "task_spec_sha256": null,
+  "image_sha256": null,
+  "actual_full_page_view": false,
+  "reviewer": null,
+  "model": null,
+  "completed_at": null,
+  "page_observation": null,
+  "ink_accounting": null,
+  "excluded_ocr_units": {},
+  "lines": [],
+  "notes": [],
+  "assets": [],
+  "unresolved": []
+}

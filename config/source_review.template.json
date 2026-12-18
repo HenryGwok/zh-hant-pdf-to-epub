@@ -1,0 +1,17 @@
+{
+  "sealed_pass_sha256": [],
+  "source_sha256": null,
+  "task_spec_sha256": null,
+  "actual_source_review": false,
+  "all_readable_ink_accounted_for": false,
+  "global_heading_and_navigation_reviewed": false,
+  "reviewer": null,
+  "model": null,
+  "completed_at": null,
+  "page_reviews": {},
+  "unit_decisions": {},
+  "inventory_alignment": {},
+  "latin_seam_decisions": {},
+  "boundary_exceptions": {},
+  "unresolved": []
+}
